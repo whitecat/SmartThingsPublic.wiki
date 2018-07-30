@@ -1,0 +1,1 @@
+https://emoji.slack-edge.com/T3NCXJGSD/pikachu_dancing/506e24a2a3e59cbc.gif
